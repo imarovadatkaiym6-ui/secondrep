@@ -1,0 +1,31 @@
+h1 {
+  margin-left: 220px;
+  font-size: 30px;
+}
+p {
+  margin-left: 220px;
+  font-size: 25px;
+}
+img {
+  margin-left: 200px;
+}
+ul li {
+  font-size: 30px;
+  color: rgb(247, 246, 249);
+}
+h2 {
+  font-size: 45px;
+}
+a {
+  font-size: 35px;
+  color: rgb(243, 224, 224);
+}
+.con2 {
+  margin-bottom: 700px;
+}
+.con1 {
+  background-color: #d2d3d5;
+  display: flex;
+  justify-content: center;
+  gap: 200px;
+}
